@@ -1,0 +1,14 @@
+# Credits
+
+Illustrative photographs from Pexels:
+
+- Hero / body finish — [Jae Park](https://www.pexels.com/photo/4069858/)
+- Complete wash — [Tima Miroshnichenko](https://www.pexels.com/photo/6873191/)
+- Two-phase wash — [Tima Miroshnichenko](https://www.pexels.com/photo/6872171/)
+- Interior — [Nikola Kolev](https://www.pexels.com/photo/18371004/)
+- Polishing — [Dextar Studio](https://www.pexels.com/photo/14615262/)
+- Coating — [Khunkorn Laowisit](https://www.pexels.com/photo/5233259/)
+- PPF — [Pușcaș Adryan](https://www.pexels.com/photo/34309316/)
+- Leather — [Alexander Mass](https://www.pexels.com/photo/33494212/)
+
+Fonts — Oswald and Manrope, distributed under the SIL Open Font License. License texts are included in public/fonts.
