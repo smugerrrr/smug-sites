@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="face" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#c5ffaf"/>
+      <stop offset=".22" stop-color="#71ff49"/>
+      <stop offset=".6" stop-color="#39ff14"/>
+      <stop offset="1" stop-color="#21c10d"/>
+    </linearGradient>
+    <path id="letter" d="M16 8H44L51 15V23H39V18H25V25H42L50 32V46L43 53H14L7 46V38H19V43H36V35H17L9 28V15Z"/>
+  </defs>
+  <g transform="translate(5 0) skewX(-7)">
+    <use href="#letter" transform="translate(5 6)" fill="#105c08"/>
+    <path d="M44 8 49 14 56 21 51 15ZM51 15 56 21V29L51 23ZM50 32 55 38V52L50 46ZM43 53 48 59H19L14 53ZM19 38 24 44V49L19 43ZM36 35 41 41V49L36 43Z" fill="#168709"/>
+    <path d="M16 8 21 14H49L44 8ZM17 25 22 31H47L42 25ZM7 38 12 44H24L19 38Z" fill="#82ff62"/>
+    <use href="#letter" fill="url(#face)"/>
+    <path d="M10 15 16 9H43" fill="none" stroke="#e1ffd5" stroke-width="1.2" stroke-linecap="round"/>
+  </g>
+</svg>
